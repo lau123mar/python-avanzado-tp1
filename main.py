@@ -1,12 +1,5 @@
-from notas import leer_notas, promedio, estado
+from notas import leer_notas, estadisticas
 
-datos = leer_notas("notas.txt")
-
-for nombre, notas in datos.items():
-    try:
-        prom = promedio(notas)
-        print(nombre, prom, estado(prom))
-    except ValueError:
-        print(nombre, "sin notas")
-
-
+mejor, conteo = estadisticas(leer_notas("notas.txt"))
+print(mejor)
+print(conteo)
