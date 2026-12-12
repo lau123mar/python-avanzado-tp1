@@ -25,3 +25,11 @@ def promedio(notas):
     if not notas:
         raise ValueError("La lista de notas está vacía")
     return sum(notas) / len(notas)
+
+def estado(prom):
+    if prom >= 8.0:
+        return "Promociona"
+    elif prom >= 6.0:
+        return "Aprueba"
+    else: 
+        return "Recupera"
