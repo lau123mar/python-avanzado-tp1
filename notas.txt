@@ -1,0 +1,6 @@
+ana,8,9,10
+juan,7,x,6
+lu,6,7
+sol
+mateo,5,4,6
+vale,10,9
