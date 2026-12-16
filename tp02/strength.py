@@ -4,4 +4,7 @@ from dataclasses import dataclass
 class item:
     name: str
     weight: float
-    
+@dataclass 
+class hand
+    capacity: float
+    can_hold(weight: float) -> bool
