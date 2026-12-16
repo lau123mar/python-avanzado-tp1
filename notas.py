@@ -42,4 +42,16 @@ def guardar_resumen(notas, ruta):
                f.write(f"{nombre}: {round(prom, 2)} ({est})\n")
            except ValueError:
               f.write(f"{nombre}: sin notas\n")
-
+def estadisticas(notas):
+     mejor = None
+     conteo = {"Promociona": 0, "Aprueba": 0, "Recupera": 0, "sin notas": 0}
+     for nombre, lista_notas in notas.items():
+        try:
+          prom = promedio(lista_notas)
+          conteo[estado(prom)] += 1
+          if mejor is None or prom > mejor[1]:
+             mejor = (nombre, prom)
+        except ValueError:
+            conteo["sin notas"] += 1
+            continue
+     return mejor, conteo

@@ -1,0 +1,6 @@
+ana: 9.0 (Promociona)
+lu: 6.5 (Aprueba)
+sol: sin notas
+mateo: 5.0 (Recupera)
+vale: 9.5 (Promociona)
+l: 5.33 (Recupera)
