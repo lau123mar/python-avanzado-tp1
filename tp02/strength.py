@@ -1,10 +1,11 @@
 from dataclasses import dataclass
 
 @dataclass (frozen=True)
-class item:
+class Item:
     name: str
     weight: float
 @dataclass 
-class hand
+class Hand:
     capacity: float
-    can_hold(weight: float) -> bool
+    def can_hold(self, weight: float) -> bool:
+        return weight <= self.capacity
