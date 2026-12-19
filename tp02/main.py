@@ -1,5 +1,6 @@
 from strength import Hand, Person, Item
-if __name__ == "__main__":    
+
+if __name__ == "__main__":
     ana = Person("Ana", 40, Hand(15), Hand(20))
     leo = Person("Leo", 25, Hand(15), Hand(20))
     result = ana.can_lift(Item("backpack", 10))
